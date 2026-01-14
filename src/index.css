@@ -1,0 +1,9 @@
+/* Base resets moved to App.css; keep smoothing and selection */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #ffe3e3;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/fontawesome.min.css">
+  </head>
+  <body>
+  <section class="header">
+    <nav>
+      <a href="indexx.html"><img src="img/logo.png" width="50px" height="50px"><a/>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-xmark"onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="indexx.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="content.html">Videos</a></li>
+            <li><a href="art.html">ArtWorks</a></li>
+            <li><a href="report.html">Contact and Report Issue</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-circle-ellipsis"onclick="showMenu()"></i>
+    </nav>
+<div class="text-box">
+  <h1> Ariel's Fanpage </h1>
+  <p>This is a Page for<br>my hobbies and favorite thing <br> to do</p>
+  <a href="#"class="hero-btn">Visit me to know more</a>
+  </section>
+
+<!---Course----->
+<section class="course">
+  <h1>Webpage's Content</h1>
+  <p>This is the Content<br>of my page</>
+
+    <div class="row">
+      <div class="course-col">
+        <h3>Animation</h3>
+        <p>Animations by different users</p>
+      </div>
+      <div class="course-col">
+        <h3>Videos</h3>
+        <p>Fan made videos</p>
+    </div>
+    <div class="course-col">
+      <h3>Artworks</h3>
+      <p>Latest Art Works</p>
+    </div>
+</section>
+
+<!---FlameChasers--->
+<section class="FlameChasers">
+  <h1>Users of the Day</h2>
+    <p>People who Participated <br> in this Web</p>
+    <div class="row">
+      <div class="FlameChasers-col">
+        <img src="img/bronya.jpg">
+        <div class="layer">
+        <h3>Bronya Zaychick</h3>
+        </div>
+      </div>
+      <div class="FlameChasers-col">
+        <img src="img/timido.jpg">
+        <div class="layer">
+        <h3>Timido</h3>
+        </div>
+      </div>
+      <div class="FlameChasers-col">
+        <img src="img/lyle.jpg">
+        <div class="layer">
+        <h3>Lyle</h3>
+        </div>
+      </div>
+
+</section>
+<!---Art---->
+<section class="art">
+  <h1>Art of the Month</h1>
+  <p>Art Contest Winner <br> of the Week</p>
+  <div class="row">
+    <div class="Fanart-col">
+      <img src="img/hutao.jpg">
+      <h3>Hu tao <br> Created by: Tom</h3>
+    </div>
+    <div class="Fanart-col">
+      <img src="img/shenhe.jpg">
+      <h3>Shenhe <br> created by: Ivan006 </h3>
+    </div>
+    <div class="Fanart-col">
+      <img src="img/sara.jpg">
+      <h3>Sara <br> created by: RaidenSimp</h3>
+    </div>
+  </div>
+</section>
+
+<!-----comments----->
+<section class="comments">
+  <h1>Comment Section</h1>
+  <p> People Comments Below</p>
+  <div class="row">
+    <div class="comment-col">
+      <img src="img/chika.gif">
+      <div>
+        <p>Ohhh My God this<br>weeks art are on fire i like it</p>
+        <h3>Fujiwara<h3>
+    </div>
+    <div class="comment-col">
+      <img src="img/megumin.gif">
+      <div>
+        <p>the Shenhe one <br> is so good !</p>
+        <h3>Megumin<h3>
+    </div>
+    <div class="comment-col">
+      <img src="img/umaru.gif">
+      <div>
+        <p>I simp for Kujou Sara<br> Love it !</p>
+        <h3>Umaru-chan<h3>
+    </div>
+  </div>
+</section>
+
+<!----Comment Section---->
+
+<section class="commentsection">
+<div class="comment-box">
+  <h2>Comment</h2>
+  <form action="#">
+    <textarea name="comment" placeholder="Type your Comment..."></textarea>
+    <button type="submit">Post Comment</button>
+
+</div>
+
+  </section>
+  <!---footer--->
+  <section class="footer">
+    <h4>About my Website</h4>
+    <p>This is a website that contains my Likes and Hobbies</p>
+    </div>
+  </section>
+
+
+
+
+<!--------Javascript for Toggle Menu ----->
+<script>
+   var navLinks = document.getElementById("navLinks");
+
+   function showMenu(){
+     navLinks.style.right = "0";
+   }
+   function hideMenu(){
+     navLinks.style.right = "-200px";
+   }
+</script>
+
+
+  </body>
+</html>

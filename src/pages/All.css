@@ -1,0 +1,38 @@
+.hero {
+  padding: var(--space-6) 0 var(--space-4);
+  color: #fff;
+}
+
+.hero h1 { 
+  font-size: 40px;
+  color: #fff;
+}
+
+.hero p { 
+  margin-top: var(--space-2);
+  color: #fff;
+}
+
+.section-title {
+  margin-bottom: var(--space-4);
+  color: #fff;
+}
+
+.grid-card { overflow: hidden; }
+.grid-card img { width: 100%; display: block; border-bottom: 1px solid var(--border); }
+.grid-card .pad { padding: var(--space-3); }
+.grid-card h3 { color: #fff; }
+
+.video-card video { width: 100%; border-bottom: 1px solid var(--border); }
+.video-card .pad h3 { color: #fff; }
+
+.contact-card input, .contact-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: var(--space-3);
+  background: #fff;
+}
+
+.contact-card button { width: 100%; }

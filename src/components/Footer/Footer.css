@@ -1,0 +1,15 @@
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: var(--space-5) 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.footer h4 {
+  margin-bottom: var(--space-2);
+}
+
+.footer p {
+  color: var(--muted);
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/fontawesome.min.css">
+  </head>
+  <body>
+  <section class="report-header">
+    <nav>
+      <a href="indexx.html"><img src="img/logo.png" width="50px" height="50px"><a/>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-xmark"onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="indexx.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="content.html">Videos</a></li>
+            <li><a href="art.html">ArtWorks</a></li>
+            <li><a href="report.html">Contact and Report Issue</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-circle-ellipsis"onclick="showMenu()"></i>
+    </nav>
+<h1>Report Issue<h1>
+</section>
+<!---- report issue---->
+<section class="location">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7892.402462699952!2d124.6396874!3d8.4798047!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x32fff2d9810e9e81%3A0x2edcd5b84a6de2a2!2sCagayan%20de%20Oro%2C%20Misamis%20Oriental!5e0!3m2!1sen!2sph!4v1649539131918!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</section>
+
+<section class="contact-us">
+  <div class="row">
+    <div class="contact-col">
+      <div>
+      <span>
+        <h1>P6 Z10 Upper Carmen</h1>
+        <p>Near Basketball Court</p>
+      </span>
+    </div>
+    <div>
+      <span>
+        <h1>09770874626</h1>
+          <p>Monday to Saturday</p>
+      </span>
+    </div>
+    <div>
+      <span>
+        <h1>villartaariel@gmail.com</h1>
+          <p>Email us</p>
+      </span>
+    </div>
+  </div>
+  <div class="contact-col">
+    <form action="form-handler.php" method="post">
+      <input type="text" name="name" placeholder="Enter your Name"required>
+      <input type="email" name="email" placeholder="Enter email address"required>
+      <input type="text" name="subject" placeholder="Enter your subject"required>
+      <textarea rows="8" name="message" placeholder="Message"></textarea>
+        <button type="submit" class="hero-btn red-btn">Send</button>
+    </form>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="footer">
+  <h4>About my Website</h4>
+  <p>This is a website that contains my Likes and Hobbies</p>
+  </div>
+</section> 
+
+
+
+
+
+<!--------Javascript for Toggle Menu ----->
+<script>
+   var navLinks = document.getElementById("navLinks");
+
+   function showMenu(){
+     navLinks.style.right = "0";
+   }
+   function hideMenu(){
+     navLinks.style.right = "-200px";
+   }
+</script>
+
+
+  </body>
+</html>

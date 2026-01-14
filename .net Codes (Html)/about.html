@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="with=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/fontawesome.min.css">
+  </head>
+  <body>
+  <section class="sub-header">
+    <nav>
+      <a href="indexx.html"><img src="img/logo.png" width="50px" height="50px"><a/>
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-xmark"onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="indexx.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="content.html">Videos</a></li>
+            <li><a href="art.html">ArtWorks</a></li>
+            <li><a href="report.html">Contact and Report Issue</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-circle-ellipsis"onclick="showMenu()"></i>
+    </nav>
+<h1>About us<h1>
+</section>
+<!---- about us content---->
+<section class="about-us">
+  <div class="row">
+    <div class="about-col">
+      <h1>Ariel's Fanpage</h1>
+      <p>This webpage is for people who share interest in any sort of media<br>someday maybe canva
+      find people who is willing to collaborate in making a gamer<br>About this vid---></p>
+      <a href=""class="hero-btn red-btn">Explore Now</a>
+  </div>
+  <div class="about-col">
+    <video src="vid/Teyvat.mp4" controls>
+
+  </div>
+</section>
+
+  
+
+
+
+
+<!--------Javascript for Toggle Menu ----->
+<script>
+   var navLinks = document.getElementById("navLinks");
+
+   function showMenu(){
+     navLinks.style.right = "0";
+   }
+   function hideMenu(){
+     navLinks.style.right = "-200px";
+   }
+</script>
+
+
+  </body>
+</html>
